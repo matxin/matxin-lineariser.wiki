@@ -2,9 +2,9 @@
 ==Unlexicalised linearisation grammars==
 
 {|
-! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
+! Language !! N. sentences (train) !! N. sentences (test) !! Mean length (test) !! Median length (test) !! Coverage !! BLEU (train) !! BLEU (test)
 |-
-| Basque   || 
+| Basque   ||                      ||                     || 13.5486            || 13.0                 || 0.7718   ||              || 0.7729
 |-
 | Catalan  || 
 |-
