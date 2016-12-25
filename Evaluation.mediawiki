@@ -1,0 +1,50 @@
+
+==Unlexicalised linearisation grammars==
+
+{|
+! Language !! Avg. length (test) !! Coverage !! BLEU
+|-
+| Basque   || 
+|-
+| Catalan  || 
+|-
+| Chinese  || 
+|-
+| Czech    || 
+|-
+| German   || 
+|-
+| English  || 
+|-
+| Spanish  || 
+|-
+| Finnish  || 
+|-
+| Turkish  || 
+|-
+|}
+
+==Bohnet et al. (2012)==
+
+{|
+! Language !! Avg. length (test) !! Coverage !! BLEU
+|-
+| Basque   || 
+|-
+| Catalan  || 
+|-
+| Chinese  || 
+|-
+| Czech    || 
+|-
+| German   || 
+|-
+| English  || 
+|-
+| Spanish  || 
+|-
+| Finnish  || 
+|-
+| Turkish  || 
+|-
+|}
