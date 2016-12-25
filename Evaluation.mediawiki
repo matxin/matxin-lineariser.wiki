@@ -24,7 +24,7 @@
 |-
 |}
 
-==Bohnet et al. (2012)==
+==Greedy trigram model (inspired by Bohnet et al., 2012)==
 
 {|
 ! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
