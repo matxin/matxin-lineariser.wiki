@@ -2,7 +2,7 @@
 ==Unlexicalised linearisation grammars==
 
 {|
-! Language !! Avg. length (test) !! Coverage !! BLEU
+! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
 |-
 | Basque   || 
 |-
@@ -27,7 +27,7 @@
 ==Bohnet et al. (2012)==
 
 {|
-! Language !! Avg. length (test) !! Coverage !! BLEU
+! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
 |-
 | Basque   || 
 |-
