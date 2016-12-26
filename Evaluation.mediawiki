@@ -127,3 +127,29 @@
 |-
 | Standard Deviation || 7.8022 || 7.9240
 |}
+
+===Turkish===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 612 || 3022
+|-
+| Minimum || 1 || 1
+|-
+| Maximum || 47 || 49
+|-
+| Range || 46 || 48
+|-
+| Median || 7 || 7
+|-
+| First Quartile || 4.75 || 5
+|-
+| Third Quartile || 11 || 11
+|-
+| Inter-Quartile Range || 6.25 || 6
+|-
+| Mean || 8.5588 || 9.1343
+|-
+| Standard Deviation || 5.8055 || 6.6422
+|}
