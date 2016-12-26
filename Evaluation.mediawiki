@@ -4,7 +4,7 @@
 {|
 ! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train) !! Coverage (Test) !! Mean BLEU Score Sample Mean (Test) !! Mean BLEU Score Sample Mean (Train)
 |-
-| Basque   || 1799 || 5396 || 13 || 12 || 0.7718 || 0.7728 || 0.????
+| Basque   || 1799 || 5396 || 13 || 12 || 0.7718 || 0.7728 || 0.7853
 |-
 | Catalan  || 
 |-
