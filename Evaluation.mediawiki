@@ -1,5 +1,5 @@
 
-==Unlexicalised linearisation grammars==
+==Unlexicalised tree linearisation grammars==
 
 {|
 ! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train) !! Coverage (Test) !! Mean BLEU Score Sample Mean (Test) !! Mean BLEU Score Sample Mean (Train)
