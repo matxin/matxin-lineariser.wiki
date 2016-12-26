@@ -26,25 +26,25 @@
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
 
 {|
-! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
+! Language !! BLEU Score (Test)
 |-
-| Basque   || ? || ? || ? || - || 0.37
+| Basque || 0.37
 |-
-| Catalan  || ? || ? || ? || - || 0.35
+| Catalan || 0.35
 |-
-| Chinese  || ? || ? || ? || - || 0.66
+| Chinese || 0.66
 |-
-| Czech    || ? || ? || ? || - || 0.41
+| Czech || 0.41
 |-
-| German   || ? || ? || ? || - || 0.32
+| German || 0.32
 |-
-| English  || ? || ? || ? || - || 0.37
+| English || 0.37
 |-
-| Spanish  || ? || ? || ? || - || 0.35
+| Spanish || 0.35
 |-
-| Finnish  || ? || ? || ? || - || 0.35
+| Finnish || 0.35
 |-
-| Turkish  || ? || ? || ? || - || 0.41
+| Turkish || 0.41
 |-
 |}
 
