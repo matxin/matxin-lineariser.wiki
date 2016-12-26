@@ -2,7 +2,7 @@
 ==Treebank statistics==
 
 {|
-! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train) !! Mean Sentence Length (Test) !! Mean Sentence Length (Train)
+! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train)
 |-
 | Basque || 1799 || 5396 || 13 || 12
 |-
@@ -11,6 +11,10 @@
 | Finnish  || 587 || 11042 || 12 || 11
 |-
 | Turkish  || 612 || 3022 || 7 || 7
+|}
+
+{|
+! Language !! Min (Test) !! Min (Train) !! Max (Test) !! Max (Train)
 |}
 
 ==Unlexicalised tree linearisation grammars==
