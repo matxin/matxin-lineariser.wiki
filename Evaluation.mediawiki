@@ -3,6 +3,14 @@
 
 {|
 ! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train)
+|-
+| Basque || 1799 || 5396 || 13 || 12
+|-
+| English  || 2077 || 12543 || 9 || 14
+|-
+| Finnish  || 587 || 11042 || 12 || 11
+|-
+| Turkish  || 612 || 3022 || 7 || 7
 |}
 
 ==Unlexicalised tree linearisation grammars==
