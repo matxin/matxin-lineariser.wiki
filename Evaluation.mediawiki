@@ -13,10 +13,6 @@
 | Turkish  || 612 || 3022 || 7 || 7
 |}
 
-{|
-! Language !! Min (Test) !! Min (Train) !! Max (Test) !! Max (Train)
-|}
-
 ==Unlexicalised tree linearisation grammars==
 
 {|
