@@ -68,7 +68,7 @@
 ===Basque===
 
 {|
-! Statistic !! Test !! Train
+! Sentence Length Statistic !! Test !! Train
 |-
 | Size || 1799 || 5396
 |-
@@ -89,4 +89,30 @@
 | Third Quartile || 17 || 17
 |-
 | Inter-Quartile Range || 8 || 8
+|}
+
+===Finnish===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 587 || 11042
+|-
+| Minimum || 1 || 1
+|-
+| Maximum || 79 || 136
+|-
+| Range || 78 || 135
+|-
+| Mean || 13.0528 || 12.3861
+|-
+| Standard Deviation || 7.8022 || 7.9240
+|-
+| Median || 12 || 11
+|-
+| First Quartile || 8 || 7
+|-
+| Third Quartile || 17 || 16
+|-
+| Inter-Quartile Range || 9 || 9
 |}
