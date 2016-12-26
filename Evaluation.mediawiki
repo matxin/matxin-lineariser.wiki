@@ -1,41 +1,26 @@
 
-==Treebank statistics==
-
-{|
-! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train)
-|-
-| Basque || 1799 || 5396 || 13 || 12
-|-
-| English  || 2077 || 12543 || 9 || 14
-|-
-| Finnish  || 587 || 11042 || 12 || 11
-|-
-| Turkish  || 612 || 3022 || 7 || 7
-|}
-
 ==Unlexicalised tree linearisation grammars==
 
 {|
-! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train) !! Coverage (Test) !! Mean BLEU Score Sample Mean (Test) !! Mean BLEU Score Sample Mean (Train)
+! Language !! Coverage (Test) !! Mean BLEU Score Sample Mean (Test) !! Mean BLEU Score Sample Mean (Train)
 |-
-| Basque   || 1799 || 5396 || 13 || 12 || 0.7718 || 0.7728 || 0.7853
+| Basque || 0.7718 || 0.7728 || 0.7853
 |-
-| Catalan  || 
+| Catalan ||
 |-
-| Chinese  || 
+| Chinese ||
 |-
-| Czech    || 
+| Czech ||
 |-
-| German   || 
+| German ||
 |-
-| English  || 2077 || ? || 9 || ? || 0.7501 || ? || ?
+| English || 0.7501 || 0.8200 || ?
 |-
-| Spanish  || 
+| Spanish ||
 |-
-| Finnish  || 587 || 11042 || 12 || 11 || 0.8139 || 0.7797 || 0.8238
+| Finnish || 0.8139 || 0.7797 || 0.8238
 |-
-| Turkish  || 612 || 3022 || 7 || 7 || 0.7364 || 0.8336 || 0.9029
-|-
+| Turkish || 0.7364 || 0.8336 || 0.9029
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
@@ -63,7 +48,7 @@
 |-
 |}
 
-==More language statistics==
+==Treebank statistics==
 
 ===Basque===
 
