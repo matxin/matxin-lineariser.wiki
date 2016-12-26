@@ -29,22 +29,22 @@
 {|
 ! Language !! N. sentences (train) !! N. sentences (test) !! Avg. length (test) !! Coverage !! BLEU
 |-
-| Basque   || 
+| Basque   || ? || ? || ? || - || 0.37
 |-
-| Catalan  || 
+| Catalan  || ? || ? || ? || - || 0.35
 |-
-| Chinese  || 
+| Chinese  || ? || ? || ? || - || 0.66
 |-
-| Czech    || 
+| Czech    || ? || ? || ? || - || 0.41
 |-
-| German   || 
+| German   || ? || ? || ? || - || 0.32
 |-
-| English  || 
+| English  || ? || ? || ? || - || 0.37
 |-
-| Spanish  || 
+| Spanish  || ? || ? || ? || - || 
 |-
-| Finnish  || 
+| Finnish  || ? || ? || ? || - || 0.35
 |-
-| Turkish  || 
+| Turkish  || ? || ? || ? || - || 0.41
 |-
 |}
