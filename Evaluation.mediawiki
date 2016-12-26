@@ -63,10 +63,6 @@
 |-
 | Range || 36 || 61
 |-
-| Mean || 13.5486 || 13.5237
-|-
-| Standard Deviation || 6.2585 || 6.4141
-|-
 | Median || 13 || 12
 |-
 | First Quartile || 9 || 9
@@ -74,6 +70,10 @@
 | Third Quartile || 17 || 17
 |-
 | Inter-Quartile Range || 8 || 8
+|-
+| Mean || 13.5486 || 13.5237
+|-
+| Standard Deviation || 6.2585 || 6.4141
 |}
 
 ===Finnish===
@@ -89,10 +89,6 @@
 |-
 | Range || 78 || 135
 |-
-| Mean || 13.0528 || 12.3861
-|-
-| Standard Deviation || 7.8022 || 7.9240
-|-
 | Median || 12 || 11
 |-
 | First Quartile || 8 || 7
@@ -100,4 +96,8 @@
 | Third Quartile || 17 || 16
 |-
 | Inter-Quartile Range || 9 || 9
+|-
+| Mean || 13.0528 || 12.3861
+|-
+| Standard Deviation || 7.8022 || 7.9240
 |}
