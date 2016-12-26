@@ -76,6 +76,32 @@
 | Standard Deviation || 6.2585 || 6.4141
 |}
 
+===English===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 2077 || 12543
+|-
+| Minimum || 1 || 1
+|-
+| Maximum || 81 || 159
+|-
+| Range || 80 || 158
+|-
+| Median || 9 || 14
+|-
+| First Quartile || 4 || 7
+|-
+| Third Quartile || 17 || 23
+|-
+| Inter-Quartile Range || 13 || 16
+|-
+| Mean || 12.0828 || 16.3108
+|-
+| Standard Deviation || 10.6025 || 12.4011
+|}
+
 ===Finnish===
 
 {|
