@@ -62,3 +62,31 @@
 | Turkish  || ? || ? || ? || - || 0.41
 |-
 |}
+
+==More language statistics==
+
+===Basque===
+
+{|
+! Statistic !! Test !! Train
+|-
+| Size || 1799 || 5396
+|-
+| Minimum || 3 || 3
+|-
+| Maximum || 39 || 64
+|-
+| Range || 36 || 61
+|-
+| Mean || 13.5486 || 13.5237
+|-
+| Standard Deviation || 6.2585 || 6.4141
+|-
+| Median || 13 || 12
+|-
+| First Quartile || 9 || 9
+|-
+| Third Quartile || 17 || 17
+|-
+| Inter-Quartile Range || 8 || 8
+|}
