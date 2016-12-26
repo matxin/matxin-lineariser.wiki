@@ -1,4 +1,10 @@
 
+==Treebank statistics==
+
+{|
+! Language !! <nowiki>#</nowiki> of Sentences (Test) !! <nowiki>#</nowiki> of Sentences (Train) !! Median Sentence Length (Test) !! Median Sentence Length (Train)
+|}
+
 ==Unlexicalised tree linearisation grammars==
 
 {|
