@@ -28,23 +28,23 @@
 {|
 ! Language !! BLEU
 |-
-| Basque || 0.37
+| Basque || 0.83370
 |-
-| Catalan || 0.35
+| Catalan || 0.91623
 |-
-| Chinese || 0.66
+| Chinese || 0.95922
 |-
-| Czech || 0.41
+| Czech || 0.82162
 |-
-| German || 0.32
+| German || 0.78782
 |-
-| English || 0.37
+| English || 0.68675
 |-
-| Spanish || 0.35
+| Spanish || 0.88910
 |-
-| Finnish || 0.35
+| Finnish || 0.79517
 |-
-| Turkish || 0.41
+| Turkish || 0.76655
 |-
 |}
 
