@@ -130,6 +130,32 @@
 | Standard Deviation || 7.8022 || 7.9240
 |}
 
+===Latin===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 230 || 2660
+|-
+| Minimum || 5 || 1
+|-
+| Maximum || 44 || 78
+|-
+| Range || 39 || 77
+|-
+| Median || 21 || 12
+|-
+| First Quartile || 16 || 7
+|-
+| Third Quartile || 25 || 18
+|-
+| Inter-Quartile Range || 9 || 11
+|-
+| Mean || 21.0087 || 14.2177
+|-
+| Standard Deviation || 6.5342 || 9.6283
+|}
+
 ===Turkish===
 
 {|
