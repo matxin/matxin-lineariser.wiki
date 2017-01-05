@@ -16,7 +16,7 @@
 |-
 | Finnish || 0.8139 || 0.7797 || 0.8238
 |-
-| German ||
+| German || 0.7292 || 0.7718
 |-
 | Latin || 0.6907 || 0.8245 || 0.7622
 |-
@@ -206,6 +206,32 @@
 | Mean || 13.0528 || 12.3861
 |-
 | Standard Deviation || 7.8022 || 7.9240
+|}
+
+===German===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 746
+|-
+| Minimum || 1
+|-
+| Maximum || 49
+|-
+| Range || 48
+|-
+| Median || 13
+|-
+| First Quartile || 8
+|-
+| Third Quartile || 20
+|-
+| Inter-Quartile Range || 12
+|-
+| Mean || 14.8029
+|-
+| Standard Deviation || 8.7081
 |}
 
 ===Latin===
