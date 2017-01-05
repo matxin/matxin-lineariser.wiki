@@ -78,6 +78,32 @@
 | Standard Deviation || 6.2585 || 6.4141
 |}
 
+===Catalan===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 834
+|-
+| Minimum || 2
+|-
+| Maximum || 103
+|-
+| Range || 101
+|-
+| Median || 23
+|-
+| First Quartile || 15.25
+|-
+| Third Quartile || 32
+|-
+| Inter-Quartile Range || 16.75
+|-
+| Mean || 24.8261
+|-
+| Standard Deviation || 13.3844
+|}
+
 ===English===
 
 {|
