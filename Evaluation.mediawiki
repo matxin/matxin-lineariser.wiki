@@ -20,7 +20,7 @@
 |-
 | Latin || 0.6907 || 0.8245 || 0.7622
 |-
-| Spanish ||
+| Spanish || 0.8119 || 0.7334
 |-
 | Turkish || 0.7364 || 0.8336 || 0.9029
 |}
@@ -258,6 +258,32 @@
 | Mean || 21.0087 || 14.2177
 |-
 | Standard Deviation || 6.5342 || 9.6283
+|}
+
+===Spanish===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 164
+|-
+| Minimum || 3
+|-
+| Maximum || 76
+|-
+| Range || 73
+|-
+| Median || 19
+|-
+| First Quartile || 12
+|-
+| Third Quartile || 29
+|-
+| Inter-Quartile Range || 17
+|-
+| Mean || 23.0244
+|-
+| Standard Deviation || 15.3432
 |}
 
 ===Turkish===
