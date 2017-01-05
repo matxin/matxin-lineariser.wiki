@@ -6,9 +6,9 @@
 |-
 | Basque || 0.7718 || 0.7728 || 0.7853
 |-
-| Catalan || 0.8515 || 0.7180
+| Catalan || 0.8515 || 0.7208
 |-
-| Chinese ||
+| Chinese || 0.7631 || 0.7407
 |-
 | Czech ||
 |-
@@ -102,6 +102,32 @@
 | Mean || 24.8261 || 24.6741
 |-
 | Standard Deviation || 13.3844 || 14.1310
+|}
+
+===Chinese===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 500
+|-
+| Minimum || 7
+|-
+| Maximum || 97
+|-
+| Range || 90
+|-
+| Median || 21.5
+|-
+| First Quartile || 15
+|-
+| Third Quartile || 30
+|-
+| Inter-Quartile Range || 15
+|-
+| Mean || 24.0240
+|-
+| Standard Deviation || 11.8940
 |}
 
 ===English===
