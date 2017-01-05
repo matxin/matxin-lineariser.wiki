@@ -83,25 +83,25 @@
 {|
 ! Sentence Length Statistic !! Test !! Train
 |-
-| Size || 834
+| Size || 834 || 5809
 |-
-| Minimum || 2
+| Minimum || 2 || 2
 |-
-| Maximum || 103
+| Maximum || 103 || 151
 |-
-| Range || 101
+| Range || 101 || 149
 |-
-| Median || 23
+| Median || 23 || 22
 |-
-| First Quartile || 15.25
+| First Quartile || 15.25 || 14
 |-
-| Third Quartile || 32
+| Third Quartile || 32 || 32
 |-
-| Inter-Quartile Range || 16.75
+| Inter-Quartile Range || 16.75 || 18
 |-
-| Mean || 24.8261
+| Mean || 24.8261 || 24.6741
 |-
-| Standard Deviation || 13.3844
+| Standard Deviation || 13.3844 || 14.1310
 |}
 
 ===English===
