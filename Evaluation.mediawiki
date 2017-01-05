@@ -125,7 +125,7 @@
 |-
 | Inter-Quartile Range || 15 || 15
 |-
-| Mean || 24.6705
+| Mean || 24.0240 || 24.6705
 |-
 | Standard Deviation || 11.8940 || 12.3369
 |}
