@@ -10,7 +10,7 @@
 |-
 | Chinese || 0.7631 || 0.7407 || 0.9008
 |-
-| Czech ||
+| Czech || 0.9021
 |-
 | English || 0.7501 || 0.8200 || 0.8798
 |-
@@ -128,6 +128,32 @@
 | Mean || 24.0240 || 24.6705
 |-
 | Standard Deviation || 11.8940 || 12.3369
+|}
+
+===Czech===
+
+{|
+! Sentence Length Statistic !! Test !! Train
+|-
+| Size || 9835
+|-
+| Minimum || 1
+|-
+| Maximum || 132
+|-
+| Range || 131
+|-
+| Median || 15
+|-
+| First Quartile || 9
+|-
+| Third Quartile || 23
+|-
+| Inter-Quartile Range || 14
+|-
+| Mean || 16.7784
+|-
+| Standard Deviation || 10.7498
 |}
 
 ===English===
