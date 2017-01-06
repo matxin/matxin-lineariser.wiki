@@ -135,25 +135,25 @@
 {|
 ! Sentence Length Statistic !! Test !! Train
 |-
-| Size || 9835
+| Size || 9835 || 66500
 |-
-| Minimum || 1
+| Minimum || 1 || 1
 |-
-| Maximum || 132
+| Maximum || 132 || 194
 |-
-| Range || 131
+| Range || 131 || 193
 |-
-| Median || 15
+| Median || 15 || 15
 |-
-| First Quartile || 9
+| First Quartile || 9 || 9
 |-
-| Third Quartile || 23
+| Third Quartile || 23 || 23
 |-
-| Inter-Quartile Range || 14
+| Inter-Quartile Range || 14 || 14
 |-
-| Mean || 16.7784
+| Mean || 16.7784 || 16.8329
 |-
-| Standard Deviation || 10.7498
+| Standard Deviation || 10.7498 || 10.9094
 |}
 
 ===English===
@@ -213,25 +213,25 @@
 {|
 ! Sentence Length Statistic !! Test !! Train
 |-
-| Size || 746
+| Size || 746 || 10289
 |-
-| Minimum || 1
+| Minimum || 1 || 2
 |-
-| Maximum || 49
+| Maximum || 49 || 106
 |-
-| Range || 48
+| Range || 48 || 104
 |-
-| Median || 13
+| Median || 13 || 16
 |-
-| First Quartile || 8
+| First Quartile || 8 || 11
 |-
-| Third Quartile || 20
+| Third Quartile || 20 || 22
 |-
-| Inter-Quartile Range || 12
+| Inter-Quartile Range || 12 || 11
 |-
-| Mean || 14.8029
+| Mean || 14.8029 || 17.3008
 |-
-| Standard Deviation || 8.7081
+| Standard Deviation || 8.7081 || 9.1370
 |}
 
 ===Latin===
@@ -265,25 +265,25 @@
 {|
 ! Sentence Length Statistic !! Test !! Train
 |-
-| Size || 164
+| Size || 164 || 9080
 |-
-| Minimum || 3
+| Minimum || 3 || 2
 |-
-| Maximum || 76
+| Maximum || 76 || 118
 |-
-| Range || 73
+| Range || 73 || 116
 |-
-| Median || 19
+| Median || 19 || 20
 |-
-| First Quartile || 12
+| First Quartile || 12 || 14
 |-
-| Third Quartile || 29
+| Third Quartile || 29 || 29
 |-
-| Inter-Quartile Range || 17
+| Inter-Quartile Range || 17 || 15
 |-
-| Mean || 23.0244
+| Mean || 23.0244 || 22.6374
 |-
-| Standard Deviation || 15.3432
+| Standard Deviation || 15.3432 || 12.1590
 |}
 
 ===Turkish===
