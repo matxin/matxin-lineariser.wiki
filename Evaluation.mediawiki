@@ -4,7 +4,7 @@
 {|
 ! Language !! Coverage (Test) !! Mean BLEU Score Sample Mean (Test) !! Mean BLEU Score Sample Mean (Train)
 |-
-| Basque || 0.7718 || 0.7728 || 0.7853
+| Basque || 0.7718 || 0.3583
 |-
 | Catalan || 0.8515 || 0.7208 || 0.7366
 |-
