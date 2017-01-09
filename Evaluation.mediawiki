@@ -1,7 +1,8 @@
 == Unlexicalised tree linearisation grammars ==
 
 {|
-! Language !! Coverage (Test) !! Bleu score (test) !! BLEU score (train)
+!Language!!Coverage (Test)!!Bleu score (test)!!BLEU score (train)
+|-
 Basque||0.7718||0.3640||0.7244
 |-
 Catalan||0.8515||0.5123||0.7737
