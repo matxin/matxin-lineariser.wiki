@@ -51,262 +51,262 @@
 
 ==Treebank statistics==
 
-===Basque===
+=== Basque ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 1799 || 5396
+|size||1799||5396
 |-
-| Minimum || 3 || 3
+|minimum||3.0000||3.0000
 |-
-| Maximum || 39 || 64
+|maximum||39.0000||64.0000
 |-
-| Range || 36 || 61
+|range||36.0000||61.0000
 |-
-| Median || 13 || 12
+|median||13.0000||12.0000
 |-
-| First Quartile || 9 || 9
+|first quartile||9.0000||9.0000
 |-
-| Third Quartile || 17 || 17
+|third quartile||17.0000||17.0000
 |-
-| Inter-Quartile Range || 8 || 8
+|inter-quartile range||8.0000||8.0000
 |-
-| Mean || 13.5486 || 13.5237
+|mean||13.5486||13.5237
 |-
-| Standard Deviation || 6.2585 || 6.4141
+|standard deviation||6.2603||6.4147
 |}
 
-===Catalan===
+=== Catalan ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 834 || 5809
+|size||834||5810
 |-
-| Minimum || 2 || 2
+|minimum||2.0000||2.0000
 |-
-| Maximum || 103 || 151
+|maximum||103.0000||151.0000
 |-
-| Range || 101 || 149
+|range||101.0000||149.0000
 |-
-| Median || 23 || 22
+|median||23.0000||22.0000
 |-
-| First Quartile || 15.25 || 14
+|first quartile||15.5000||14.0000
 |-
-| Third Quartile || 32 || 32
+|third quartile||32.0000||32.0000
 |-
-| Inter-Quartile Range || 16.75 || 18
+|inter-quartile range||16.5000||18.0000
 |-
-| Mean || 24.8261 || 24.6741
+|mean||24.8261||24.6737
 |-
-| Standard Deviation || 13.3844 || 14.1310
+|standard deviation||13.3924||14.1311
 |}
 
-===Chinese===
+=== Chinese ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 500 || 3997
+|size||500||3997
 |-
-| Minimum || 7 || 4
+|minimum||7.0000||4.0000
 |-
-| Maximum || 97 || 111
+|maximum||97.0000||111.0000
 |-
-| Range || 90 || 107
+|range||90.0000||107.0000
 |-
-| Median || 21.5 || 22
+|median||21.5000||22.0000
 |-
-| First Quartile || 15 || 16
+|first quartile||15.0000||16.0000
 |-
-| Third Quartile || 30 || 31
+|third quartile||30.0000||31.0000
 |-
-| Inter-Quartile Range || 15 || 15
+|inter-quartile range||15.0000||15.0000
 |-
-| Mean || 24.0240 || 24.6705
+|mean||24.0240||24.6705
 |-
-| Standard Deviation || 11.8940 || 12.3369
+|standard deviation||11.9059||12.3384
 |}
 
-===Czech===
+=== Czech ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 9835 || 66500
+|size||9835||66500
 |-
-| Minimum || 1 || 1
+|minimum||1.0000||1.0000
 |-
-| Maximum || 132 || 194
+|maximum||132.0000||194.0000
 |-
-| Range || 131 || 193
+|range||131.0000||193.0000
 |-
-| Median || 15 || 15
+|median||15.0000||15.0000
 |-
-| First Quartile || 9 || 9
+|first quartile||9.0000||9.0000
 |-
-| Third Quartile || 23 || 23
+|third quartile||23.0000||23.0000
 |-
-| Inter-Quartile Range || 14 || 14
+|inter-quartile range||14.0000||14.0000
 |-
-| Mean || 16.7784 || 16.8329
+|mean||16.7784||16.8329
 |-
-| Standard Deviation || 10.7498 || 10.9094
+|standard deviation||10.7504||10.9095
 |}
 
-===English===
+=== English ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 2077 || 12543
+|size||2077||12543
 |-
-| Minimum || 1 || 1
+|minimum||1.0000||1.0000
 |-
-| Maximum || 81 || 159
+|maximum||81.0000||159.0000
 |-
-| Range || 80 || 158
+|range||80.0000||158.0000
 |-
-| Median || 9 || 14
+|median||9.0000||14.0000
 |-
-| First Quartile || 4 || 7
+|first quartile||4.0000||7.0000
 |-
-| Third Quartile || 17 || 23
+|third quartile||17.0000||23.0000
 |-
-| Inter-Quartile Range || 13 || 16
+|inter-quartile range||13.0000||16.0000
 |-
-| Mean || 12.0828 || 16.3108
+|mean||12.0828||16.3108
 |-
-| Standard Deviation || 10.6025 || 12.4011
+|standard deviation||10.6050||12.4016
 |}
 
-===Finnish===
+=== Finnish ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 587 || 11042
+|size||648||12217
 |-
-| Minimum || 1 || 1
+|minimum||1.0000||1.0000
 |-
-| Maximum || 79 || 136
+|maximum||98.0000||238.0000
 |-
-| Range || 78 || 135
+|range||97.0000||237.0000
 |-
-| Median || 12 || 11
+|median||12.0000||12.0000
 |-
-| First Quartile || 8 || 7
+|first quartile||8.0000||7.0000
 |-
-| Third Quartile || 17 || 16
+|third quartile||18.0000||17.0000
 |-
-| Inter-Quartile Range || 9 || 9
+|inter-quartile range||10.0000||10.0000
 |-
-| Mean || 13.0528 || 12.3861
+|mean||14.1049||13.3192
 |-
-| Standard Deviation || 7.8022 || 7.9240
+|standard deviation||9.7217||9.4880
 |}
 
-===German===
+=== German ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 746 || 10289
+|size||746||10289
 |-
-| Minimum || 1 || 2
+|minimum||1.0000||2.0000
 |-
-| Maximum || 49 || 106
+|maximum||49.0000||106.0000
 |-
-| Range || 48 || 104
+|range||48.0000||104.0000
 |-
-| Median || 13 || 16
+|median||13.0000||16.0000
 |-
-| First Quartile || 8 || 11
+|first quartile||8.0000||11.0000
 |-
-| Third Quartile || 20 || 22
+|third quartile||20.0000||22.0000
 |-
-| Inter-Quartile Range || 12 || 11
+|inter-quartile range||12.0000||11.0000
 |-
-| Mean || 14.8029 || 17.3008
+|mean||14.8029||17.3008
 |-
-| Standard Deviation || 8.7081 || 9.1370
+|standard deviation||8.7140||9.1374
 |}
 
-===Latin===
+=== Latin ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 230 || 2660
+|size||230||2660
 |-
-| Minimum || 5 || 1
+|minimum||5.0000||1.0000
 |-
-| Maximum || 44 || 78
+|maximum||44.0000||78.0000
 |-
-| Range || 39 || 77
+|range||39.0000||77.0000
 |-
-| Median || 21 || 12
+|median||21.0000||12.0000
 |-
-| First Quartile || 16 || 7
+|first quartile||16.0000||7.0000
 |-
-| Third Quartile || 25 || 18
+|third quartile||25.0000||18.0000
 |-
-| Inter-Quartile Range || 9 || 11
+|inter-quartile range||9.0000||11.0000
 |-
-| Mean || 21.0087 || 14.2177
+|mean||21.0087||14.2177
 |-
-| Standard Deviation || 6.5342 || 9.6283
+|standard deviation||6.5484||9.6301
 |}
 
-===Spanish===
+=== Spanish ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 164 || 9080
+|size||164||9080
 |-
-| Minimum || 3 || 2
+|minimum||3.0000||2.0000
 |-
-| Maximum || 76 || 118
+|maximum||76.0000||118.0000
 |-
-| Range || 73 || 116
+|range||73.0000||116.0000
 |-
-| Median || 19 || 20
+|median||19.0000||20.0000
 |-
-| First Quartile || 12 || 14
+|first quartile||12.0000||14.0000
 |-
-| Third Quartile || 29 || 29
+|third quartile||29.0000||29.0000
 |-
-| Inter-Quartile Range || 17 || 15
+|inter-quartile range||17.0000||15.0000
 |-
-| Mean || 23.0244 || 22.6374
+|mean||23.0244||22.6374
 |-
-| Standard Deviation || 15.3432 || 12.1590
+|standard deviation||15.3902||12.1597
 |}
 
-===Turkish===
+=== Turkish ===
 
 {|
-! Sentence Length Statistic !! Test !! Train
+!Corpus sentence length statistic!!Test!!Train
 |-
-| Size || 612 || 3022
+|size||612||3022
 |-
-| Minimum || 1 || 1
+|minimum||1.0000||1.0000
 |-
-| Maximum || 47 || 49
+|maximum||47.0000||49.0000
 |-
-| Range || 46 || 48
+|range||46.0000||48.0000
 |-
-| Median || 7 || 7
+|median||7.0000||7.0000
 |-
-| First Quartile || 4.75 || 5
+|first quartile||4.5000||5.0000
 |-
-| Third Quartile || 11 || 11
+|third quartile||11.0000||11.0000
 |-
-| Inter-Quartile Range || 6.25 || 6
+|inter-quartile range||6.5000||6.0000
 |-
-| Mean || 8.5588 || 9.1343
+|mean||8.5588||9.1343
 |-
-| Standard Deviation || 5.8055 || 6.6422
+|standard deviation||5.8103||6.6433
 |}
