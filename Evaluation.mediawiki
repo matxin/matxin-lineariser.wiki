@@ -56,25 +56,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||1799||5396
+|Size||1799||5396
 |-
-|minimum||3.0000||3.0000
+|Minimum||3.0000||3.0000
 |-
-|maximum||39.0000||64.0000
+|Maximum||39.0000||64.0000
 |-
-|range||36.0000||61.0000
+|Range||36.0000||61.0000
 |-
-|median||13.0000||12.0000
+|Median||13.0000||12.0000
 |-
-|first quartile||9.0000||9.0000
+|First quartile||9.0000||9.0000
 |-
-|third quartile||17.0000||17.0000
+|Third quartile||17.0000||17.0000
 |-
-|inter-quartile range||8.0000||8.0000
+|Inter-quartile range||8.0000||8.0000
 |-
-|mean||13.5486||13.5237
+|Mean||13.5486||13.5237
 |-
-|standard deviation||6.2603||6.4147
+|Standard deviation||6.2603||6.4147
 |}
 
 === Catalan ===
@@ -82,25 +82,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||834||5810
+|Size||834||5810
 |-
-|minimum||2.0000||2.0000
+|Minimum||2.0000||2.0000
 |-
-|maximum||103.0000||151.0000
+|Maximum||103.0000||151.0000
 |-
-|range||101.0000||149.0000
+|Range||101.0000||149.0000
 |-
-|median||23.0000||22.0000
+|Median||23.0000||22.0000
 |-
-|first quartile||15.5000||14.0000
+|First quartile||15.5000||14.0000
 |-
-|third quartile||32.0000||32.0000
+|Third quartile||32.0000||32.0000
 |-
-|inter-quartile range||16.5000||18.0000
+|Inter-quartile range||16.5000||18.0000
 |-
-|mean||24.8261||24.6737
+|Mean||24.8261||24.6737
 |-
-|standard deviation||13.3924||14.1311
+|Standard deviation||13.3924||14.1311
 |}
 
 === Chinese ===
@@ -108,25 +108,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||500||3997
+|Size||500||3997
 |-
-|minimum||7.0000||4.0000
+|Minimum||7.0000||4.0000
 |-
-|maximum||97.0000||111.0000
+|Maximum||97.0000||111.0000
 |-
-|range||90.0000||107.0000
+|Range||90.0000||107.0000
 |-
-|median||21.5000||22.0000
+|Median||21.5000||22.0000
 |-
-|first quartile||15.0000||16.0000
+|First quartile||15.0000||16.0000
 |-
-|third quartile||30.0000||31.0000
+|Third quartile||30.0000||31.0000
 |-
-|inter-quartile range||15.0000||15.0000
+|Inter-quartile range||15.0000||15.0000
 |-
-|mean||24.0240||24.6705
+|Mean||24.0240||24.6705
 |-
-|standard deviation||11.9059||12.3384
+|Standard deviation||11.9059||12.3384
 |}
 
 === Czech ===
@@ -134,25 +134,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||9835||66500
+|Size||9835||66500
 |-
-|minimum||1.0000||1.0000
+|Minimum||1.0000||1.0000
 |-
-|maximum||132.0000||194.0000
+|Maximum||132.0000||194.0000
 |-
-|range||131.0000||193.0000
+|Range||131.0000||193.0000
 |-
-|median||15.0000||15.0000
+|Median||15.0000||15.0000
 |-
-|first quartile||9.0000||9.0000
+|First quartile||9.0000||9.0000
 |-
-|third quartile||23.0000||23.0000
+|Third quartile||23.0000||23.0000
 |-
-|inter-quartile range||14.0000||14.0000
+|Inter-quartile range||14.0000||14.0000
 |-
-|mean||16.7784||16.8329
+|Mean||16.7784||16.8329
 |-
-|standard deviation||10.7504||10.9095
+|Standard deviation||10.7504||10.9095
 |}
 
 === English ===
@@ -160,25 +160,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||2077||12543
+|Size||2077||12543
 |-
-|minimum||1.0000||1.0000
+|Minimum||1.0000||1.0000
 |-
-|maximum||81.0000||159.0000
+|Maximum||81.0000||159.0000
 |-
-|range||80.0000||158.0000
+|Range||80.0000||158.0000
 |-
-|median||9.0000||14.0000
+|Median||9.0000||14.0000
 |-
-|first quartile||4.0000||7.0000
+|First quartile||4.0000||7.0000
 |-
-|third quartile||17.0000||23.0000
+|Third quartile||17.0000||23.0000
 |-
-|inter-quartile range||13.0000||16.0000
+|Inter-quartile range||13.0000||16.0000
 |-
-|mean||12.0828||16.3108
+|Mean||12.0828||16.3108
 |-
-|standard deviation||10.6050||12.4016
+|Standard deviation||10.6050||12.4016
 |}
 
 === Finnish ===
@@ -186,25 +186,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||648||12217
+|Size||648||12217
 |-
-|minimum||1.0000||1.0000
+|Minimum||1.0000||1.0000
 |-
-|maximum||98.0000||238.0000
+|Maximum||98.0000||238.0000
 |-
-|range||97.0000||237.0000
+|Range||97.0000||237.0000
 |-
-|median||12.0000||12.0000
+|Median||12.0000||12.0000
 |-
-|first quartile||8.0000||7.0000
+|First quartile||8.0000||7.0000
 |-
-|third quartile||18.0000||17.0000
+|Third quartile||18.0000||17.0000
 |-
-|inter-quartile range||10.0000||10.0000
+|Inter-quartile range||10.0000||10.0000
 |-
-|mean||14.1049||13.3192
+|Mean||14.1049||13.3192
 |-
-|standard deviation||9.7217||9.4880
+|Standard deviation||9.7217||9.4880
 |}
 
 === German ===
@@ -212,25 +212,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||746||10289
+|Size||746||10289
 |-
-|minimum||1.0000||2.0000
+|Minimum||1.0000||2.0000
 |-
-|maximum||49.0000||106.0000
+|Maximum||49.0000||106.0000
 |-
-|range||48.0000||104.0000
+|Range||48.0000||104.0000
 |-
-|median||13.0000||16.0000
+|Median||13.0000||16.0000
 |-
-|first quartile||8.0000||11.0000
+|First quartile||8.0000||11.0000
 |-
-|third quartile||20.0000||22.0000
+|Third quartile||20.0000||22.0000
 |-
-|inter-quartile range||12.0000||11.0000
+|Inter-quartile range||12.0000||11.0000
 |-
-|mean||14.8029||17.3008
+|Mean||14.8029||17.3008
 |-
-|standard deviation||8.7140||9.1374
+|Standard deviation||8.7140||9.1374
 |}
 
 === Latin ===
@@ -238,25 +238,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||230||2660
+|Size||230||2660
 |-
-|minimum||5.0000||1.0000
+|Minimum||5.0000||1.0000
 |-
-|maximum||44.0000||78.0000
+|Maximum||44.0000||78.0000
 |-
-|range||39.0000||77.0000
+|Range||39.0000||77.0000
 |-
-|median||21.0000||12.0000
+|Median||21.0000||12.0000
 |-
-|first quartile||16.0000||7.0000
+|First quartile||16.0000||7.0000
 |-
-|third quartile||25.0000||18.0000
+|Third quartile||25.0000||18.0000
 |-
-|inter-quartile range||9.0000||11.0000
+|Inter-quartile range||9.0000||11.0000
 |-
-|mean||21.0087||14.2177
+|Mean||21.0087||14.2177
 |-
-|standard deviation||6.5484||9.6301
+|Standard deviation||6.5484||9.6301
 |}
 
 === Spanish ===
@@ -264,25 +264,25 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||164||9080
+|Size||164||9080
 |-
-|minimum||3.0000||2.0000
+|Minimum||3.0000||2.0000
 |-
-|maximum||76.0000||118.0000
+|Maximum||76.0000||118.0000
 |-
-|range||73.0000||116.0000
+|Range||73.0000||116.0000
 |-
-|median||19.0000||20.0000
+|Median||19.0000||20.0000
 |-
-|first quartile||12.0000||14.0000
+|First quartile||12.0000||14.0000
 |-
-|third quartile||29.0000||29.0000
+|Third quartile||29.0000||29.0000
 |-
-|inter-quartile range||17.0000||15.0000
+|Inter-quartile range||17.0000||15.0000
 |-
-|mean||23.0244||22.6374
+|Mean||23.0244||22.6374
 |-
-|standard deviation||15.3902||12.1597
+|Standard deviation||15.3902||12.1597
 |}
 
 === Turkish ===
@@ -290,23 +290,23 @@
 {|
 !Corpus sentence length statistic!!Test!!Train
 |-
-|size||612||3022
+|Size||612||3022
 |-
-|minimum||1.0000||1.0000
+|Minimum||1.0000||1.0000
 |-
-|maximum||47.0000||49.0000
+|Maximum||47.0000||49.0000
 |-
-|range||46.0000||48.0000
+|Range||46.0000||48.0000
 |-
-|median||7.0000||7.0000
+|Median||7.0000||7.0000
 |-
-|first quartile||4.5000||5.0000
+|First quartile||4.5000||5.0000
 |-
-|third quartile||11.0000||11.0000
+|Third quartile||11.0000||11.0000
 |-
-|inter-quartile range||6.5000||6.0000
+|Inter-quartile range||6.5000||6.0000
 |-
-|mean||8.5588||9.1343
+|Mean||8.5588||9.1343
 |-
-|standard deviation||5.8103||6.6433
+|Standard deviation||5.8103||6.6433
 |}
