@@ -28,6 +28,10 @@
 !Language!!Coverage (projectivised test)!!BLEU score (projectivised test)!!BLEU score (projectivised train)
 |-
 |Basque||0.7453||0.3359||0.8607
+|-
+|Catalan||0.8334||0.3057||0.8247
+|-
+|Chinese||0.7443||0.3962||0.9522
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
