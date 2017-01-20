@@ -1,7 +1,7 @@
 == Unlexicalised tree linearisation grammars ==
 
 {|
-!Language!!Coverage (Test)!!Bleu score (test)!!BLEU score (train)
+!Language!!Coverage (test)!!BLEU score (test)!!BLEU score (train)
 |-
 |Basque||0.7718||0.3640||0.7244
 |-
@@ -22,6 +22,12 @@
 |Spanish||0.8119||0.4517||0.7237
 |-
 |Turkish||0.7364||0.4323||0.8394
+|}
+
+{|
+!Language!!Coverage (projectivised test)!!BLEU score (projectivised test)!!BLEU score (projectivised train)
+|-
+|Basque||0.7453||0.3359||0.8607
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
