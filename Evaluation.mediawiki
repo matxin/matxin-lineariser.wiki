@@ -32,6 +32,8 @@
 |Catalan||0.8334||0.3057||0.8247
 |-
 |Chinese||0.7443||0.3962||0.9522
+|-
+|Czech||0.8440||0.3053
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
