@@ -34,6 +34,8 @@
 |Chinese||0.7443||0.3962||0.9522
 |-
 |Czech||0.8440||0.3053||0.7400
+|-
+|English||0.7534||0.4276||0.9331
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
