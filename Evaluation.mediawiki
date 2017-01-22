@@ -37,7 +37,9 @@
 |-
 |English||0.7534||0.4276||0.9331
 |-
-|Finnish||0.7753||0.3544
+|Finnish||0.7753||0.3544||0.8641
+|-
+|German||0.7091||0.3313
 |}
 
 ==Greedy trigram model (inspired by Bohnet et al., 2012)==
